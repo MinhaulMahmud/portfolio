@@ -109,7 +109,7 @@ export const experiences: Experience[] = [
     id: 1,
     title: 'Senior Executive – IT',
     company: 'Safar Al Barakah, Chattogram',
-    duration: 'July 2025 – November 2025',
+    duration: 'July 2025 – August 2026',
     responsibilities: [
       'Built, updated, and maintained the company website',
       'Managed online ticketing systems, ensuring smooth operations',
@@ -121,7 +121,7 @@ export const experiences: Experience[] = [
     id: 2,
     title: 'Executive Operations',
     company: 'Asprinning Bangladesh, Chattogram',
-    duration: 'January 2025 – May 2025',
+    duration: 'January 2025 – June 2025',
     responsibilities: [
       'Maintained and managed student portal operations',
       'Handled documentation and digital record management',
