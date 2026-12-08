@@ -4,7 +4,7 @@ export const projects: Project[] = [
   {
     id: 1,
     title: 'Safar Al Barakah Website',
-    description: 'Business website with Google Maps API for location services and a one-click WhatsApp messaging system for rapid sales generation.',
+    description: 'Company website and online ticketing system for an Umrah travel agency. Rebuilt in Next.js with a backend admin panel so packages, prices, services and client reviews can be updated without code changes.',
     technologies: ['Next.js', 'React', 'Google Maps API', 'WhatsApp Integration'],
     liveUrl: 'https://www.safaralbarakah.com',
     featured: true,
@@ -20,7 +20,7 @@ export const projects: Project[] = [
   {
     id: 3,
     title: 'ALAAZ ALSAH Restaurant POS System',
-    description: 'Full POS with customer ordering, admin dashboard, sales analytics, inventory tracking, role-based access & CSRF protection.',
+    description: 'Bilingual (English/Arabic) restaurant POS with variant and add-on pricing, transactional order management, 5% VAT, restock-cost tracking, dashboard analytics and ESC/POS receipt printing.',
     technologies: ['Laravel', 'SQLite/MySQL', 'Blade', 'Tailwind CSS', 'JavaScript'],
     githubUrl: 'https://github.com/MinhaulMahmud/RestaurantPOS',
   },
@@ -91,7 +91,7 @@ export const education: Education[] = [
   {
     id: 2,
     degree: 'Higher Secondary School Certificate (HSC)',
-    institution: 'Chattogram Biggan Collage',
+    institution: 'Chattogram Biggan College',
     year: '2019',
     location: 'Chattogram, Bangladesh',
   },
@@ -112,10 +112,12 @@ export const experiences: Experience[] = [
     duration: 'July 2025 – August 2026',
     responsibilities: [
       'Built, updated, and maintained the company website',
+      'Rebuilt the site from React to Next.js with an admin panel, so content updates no longer need code changes',
       'Managed online ticketing systems, ensuring smooth operations',
       'Maintained and organized client data for efficient access and security',
       'Analyzed client data to support business decision-making',
     ],
+    
   },
   {
     id: 2,
@@ -123,10 +125,10 @@ export const experiences: Experience[] = [
     company: 'Asprinning Bangladesh, Chattogram',
     duration: 'January 2025 – June 2025',
     responsibilities: [
-      'Maintained and managed student portal operations',
+      'Provided IT support for staff and students',
+      'Maintained LAN/WAN network and CCTV systems',
+      'Handled software installation and hardware checks',
       'Handled documentation and digital record management',
-      'Provided technical support and computer device troubleshooting',
-      'Assisted in IT infrastructure maintenance',
     ],
   },
   {
